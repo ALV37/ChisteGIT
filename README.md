@@ -12,9 +12,6 @@ Es un instituto de Formación profesonal.
 ~$ fastfetch
 ```
 
-## Contributing
+## ¿Por qué leches pones un comando de un repo de Linux?
 
-Pull requests are welcome. For major changes, please open an issue first
-to discuss what you would like to change.
-
-Please make sure to update tests as appropriate.
+¿Y por qué no? ¿Hay algún problema, matao?
